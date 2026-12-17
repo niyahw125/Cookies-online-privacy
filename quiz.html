@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cookies and Online Privacy Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+<nav>
+  <a href="index.html">Home</a>
+  <a href="cookies.html">How Cookies Work</a>
+  <a href="privacy.html">Cookies and Privacy</a>
+  <a href="concepts.html">Key Concepts</a>
+  <a href="references.html">References</a>
+  <a href="quiz.html">Quiz</a>
+  <a href="about.html">About</a>
+</nav>
+ 
+  
+<h1>Test Your Knowledge</h1>
+
+<p class="highlight">
+  Test your understanding of cookies and online privacy.
+  You have 10 minutes to answer 10 questions.
+</p>
+<!-- Quiz timer -->
+<h2>Time Remaining: <span id="timer">10:00</span></h2>
+
+<!-- Quiz form -->
+<form id="quizForm">
+<!-- Question 1: Fill in the blank -->
+<fieldset>
+  <legend>1. Small pieces of data stored in your browser are called ______.</legend>
+  <label for="q1">Your answer:</label>
+  <input type="text" id="q1" name="q1">
+</fieldset>
+<!-- Question 2: Fill in the blank -->
+<fieldset>
+  <legend>2. A ______ cookie usually expires when your browser session ends.</legend>
+  <label for="q2">Your answer:</label>
+  <input type="text" id="q2" name="q2">
+</fieldset>
+
+<!-- Question 3: Multiple choice -->
+<fieldset>
+  <legend>3. Why do websites use cookies?</legend>
+
+  <label>
+    <input type="radio" name="q3" value="a">
+    To remember user preferences
+  </label><br>
+
+  <label>
+    <input type="radio" name="q3" value="b">
+    To damage computers
+  </label><br>
+
+  <label>
+    <input type="radio" name="q3" value="c">
+    To increase internet speed
+  </label>
+</fieldset>
+
+<!-- Question 4: Multiple choice -->
+<fieldset>
+  <legend>4. Which cookies can track users across different websites?</legend>
+
+  <label>
+    <input type="radio" name="q4" value="a">
+    Session cookies
+  </label><br>
+
+  <label>
+    <input type="radio" name="q4" value="b">
+    Third-party cookies
+  </label><br>
+
+  <label>
+    <input type="radio" name="q4" value="c">
+    Temporary cookies
+  </label>
+</fieldset>
+
+<!-- Question 5: Multiple choice -->
+<fieldset>
+  <legend>5. Where are cookies stored?</legend>
+
+  <label>
+    <input type="radio" name="q5" value="a">
+    In the keyboard
+  </label><br>
+
+  <label>
+    <input type="radio" name="q5" value="b">
+    In the browser
+  </label><br>
+
+  <label>
+    <input type="radio" name="q5" value="c">
+    In the monitor
+  </label>
+</fieldset>
+
+<!-- Question 6: Multiple choice -->
+<fieldset>
+  <legend>6. Which cookies remain until they expire or are deleted?</legend>
+
+  <label>
+    <input type="radio" name="q6" value="a">
+    Persistent cookies
+  </label><br>
+
+  <label>
+    <input type="radio" name="q6" value="b">
+    Session cookies
+  </label><br>
+
+  <label>
+    <input type="radio" name="q6" value="c">
+    Temporary cookies
+  </label>
+</fieldset>
+
+<!-- Question 7: Multiple choice -->
+<fieldset>
+  <legend>7. What can happen when you delete cookies?</legend>
+
+  <label>
+    <input type="radio" name="q7" value="a">
+    Your computer shuts down
+  </label><br>
+
+  <label>
+    <input type="radio" name="q7" value="b">
+    Your internet stops working
+  </label><br>
+
+  <label>
+    <input type="radio" name="q7" value="c">
+    You may be signed out of websites
+  </label>
+</fieldset>
+
+<!-- Question 8: Multiple choice -->
+<fieldset>
+  <legend>8. What is cookie consent?</legend>
+
+  <label>
+    <input type="radio" name="q8" value="a">
+    Downloading a browser
+  </label><br>
+
+  <label>
+    <input type="radio" name="q8" value="b">
+    Giving permission to use certain cookies
+  </label><br>
+
+  <label>
+    <input type="radio" name="q8" value="c">
+    Creating a password
+  </label>
+</fieldset>
+
+<!-- Question 9: Select all that apply -->
+<fieldset>
+  <legend>9. Which actions help protect your online privacy?
+  Select all that apply.</legend>
+
+  <label>
+    <input type="checkbox" name="q9" value="a">
+    Delete saved cookies
+  </label><br>
+
+  <label>
+    <input type="checkbox" name="q9" value="b">
+    Limit third-party cookies
+  </label><br>
+
+  <label>
+    <input type="checkbox" name="q9" value="c">
+    Accept every advertising cookie
+  </label>
+</fieldset>
+<!-- Question 10: Select all that apply -->
+<fieldset>
+  <legend>10. Which of the following are common uses of cookies?
+  Select all that apply.</legend>
+
+  <label>
+    <input type="checkbox" name="q10" value="a">
+    Remembering language preferences
+  </label><br>
+
+  <label>
+    <input type="checkbox" name="q10" value="b">
+    Keeping items in a shopping cart
+  </label><br>
+
+  <label>
+    <input type="checkbox" name="q10" value="c">
+    Repairing computer hardware
+  </label>
+</fieldset>
+
+<!-- Submit and retake buttons -->
+<button type="submit">Submit Quiz</button>
+<button type="reset">Retake Quiz</button>
+</form>
+
+<!-- Quiz results -->
+<div id="results"></div>
+
+<script src="quiz.js"></script>
+<footer>
+  <p>
+    This is a class project for
+    <a href="https://ksuweb.github.io/IT3203/">IT 3203</a>.
+  </p>
+</footer>
+</body>
+</html>
+
