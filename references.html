@@ -10,12 +10,12 @@
 <body>
 
   <!-- Main navigation menu -->
-  <nav>
+  <nav aria-label="Main navigation">
     <a href="index.html">Home</a>
     <a href="cookies.html">How Cookies Work</a>
     <a href="privacy.html">Cookies and Privacy</a>
     <a href="concepts.html">Key Concepts</a>
-    <a href="references.html">References</a>
+    <a href="references.html" aria-current="page">References</a>
     <a href="quiz.html">Quiz</a>
     <a href="about.html">About</a>
   </nav>
@@ -24,14 +24,19 @@
 
     <h1>References and Resources</h1>
 
-    <p class="highlight">
-      The following resources provide additional information
-      about cookies, online tracking, browser settings, and
-      ways to protect your online privacy.
-    </p>
+    <!-- Research introduction -->
+    <div class="highlight">
+      <p>
+        The following resources provide information about
+        cookies, online tracking, browser security, and
+        ways to protect personal information online.
+        These resources were used to support the research
+        presented throughout this website.
+      </p>
+    </div>
 
-    <!-- Research references -->
-    <h2>Research Sources</h2>
+    <!-- Technical research sources -->
+    <h2>Cookies and Website Technology</h2>
 
     <h3>1. MDN Web Docs</h3>
 
@@ -43,9 +48,10 @@
     </p>
 
     <p>
-      This resource explains how cookies work, how browsers
-      store them, and how websites use cookies to remember
-      information about visitors.
+      This resource explains how cookies are created,
+      stored, and transmitted between web browsers and
+      servers. It also explains the differences between
+      session and persistent cookies.
     </p>
 
     <h3>2. MDN Web Docs</h3>
@@ -58,12 +64,31 @@
     </p>
 
     <p>
-      This resource explains how third-party cookies work,
-      how they can track users across websites, and why
-      they create privacy concerns.
+      This resource explains how third-party cookies
+      work and how companies may use them to recognize
+      visitors across multiple websites.
     </p>
 
-    <h3>3. Federal Trade Commission</h3>
+    <h3>3. MDN Web Docs</h3>
+
+    <p>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
+         target="_blank" rel="noopener noreferrer">
+        Set-Cookie Header
+      </a>
+    </p>
+
+    <p>
+      This documentation explains how web servers send
+      cookies to browsers. It provides information about
+      cookie attributes such as Secure, HttpOnly,
+      SameSite, and Max-Age.
+    </p>
+
+    <!-- Online privacy research -->
+    <h2>Online Privacy and Tracking</h2>
+
+    <h3>4. Federal Trade Commission</h3>
 
     <p>
       <a href="https://consumer.ftc.gov/articles/how-websites-and-apps-collect-and-use-your-information"
@@ -73,27 +98,10 @@
     </p>
 
     <p>
-      This article explains how companies collect information
-      about internet users and provides recommendations for
-      managing personal information online.
-    </p>
-
-    <!-- Additional privacy resources -->
-    <h2>Additional Resources</h2>
-
-    <h3>4. Mozilla Support</h3>
-
-    <p>
-      <a href="https://support.mozilla.org/en-US/kb/clear-cookies-and-site-data-firefox"
-         target="_blank" rel="noopener noreferrer">
-        Clear Cookies and Site Data in Firefox
-      </a>
-    </p>
-
-    <p>
-      This resource provides step-by-step instructions for
-      removing cookies and managing stored website data
-      in the Firefox browser.
+      This article explains how websites and applications
+      collect information about users. It also provides
+      recommendations for managing online privacy and
+      reducing unwanted tracking.
     </p>
 
     <h3>5. Firefox</h3>
@@ -106,38 +114,110 @@
     </p>
 
     <p>
-      This resource explains browser fingerprinting and
-      how websites can recognize users through information
-      about their devices and browsers.
+      This resource explains how browser fingerprinting
+      can combine information about a person's device
+      and browser to recognize them across websites.
     </p>
 
-    <!-- Image source -->
-    <h2>Image Credit</h2>
+    <!-- Browser management resources -->
+    <h2>Managing Cookies and Browser Settings</h2>
+
+    <h3>6. Mozilla Support</h3>
 
     <p>
-      The cookie consent banner displayed on the Cookies
-      and Privacy page is a screenshot from the
-      <a href="https://www.ugg.com/"
+      <a href="https://support.mozilla.org/en-US/kb/clear-cookies-and-site-data-firefox"
          target="_blank" rel="noopener noreferrer">
-        UGG website
-      </a>.
+        Clear Cookies and Site Data in Firefox
+      </a>
     </p>
 
-    <!-- Summary of research -->
-    <h2>What I Learned</h2>
+    <p>
+      This resource provides instructions for deleting
+      cookies and managing website data in Firefox.
+      It demonstrates how users can take control of
+      information stored in their browsers.
+    </p>
 
-    <p class="highlight">
-      Through this research, I learned that cookies can
-      make browsing more convenient, but they can also
-      affect online privacy. I also learned that deleting
-      cookies does not completely prevent online tracking.
-      Understanding privacy settings and cookie preferences
-      can help users make more informed decisions online.
+    <!-- Cybersecurity research -->
+    <h2>Cookie and Session Security</h2>
+
+    <h3>7. OWASP Foundation</h3>
+
+    <p>
+      <a href="https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html"
+         target="_blank" rel="noopener noreferrer">
+        Session Management Cheat Sheet
+      </a>
+    </p>
+
+    <p>
+      This resource explains the importance of protecting
+      user sessions. It discusses secure cookie settings,
+      session identifiers, and methods developers can
+      use to reduce unauthorized account access.
+    </p>
+
+    <!-- Original image source -->
+    <h2>Image Credit</h2>
+
+    <figure>
+      <img src="cookie-banner.jpeg"
+           alt="Example of a cookie consent notice from UGG"
+           loading="lazy">
+
+      <figcaption>
+        Cookie consent banner from the
+        <a href="https://www.ugg.com/"
+           target="_blank" rel="noopener noreferrer">
+          UGG website
+        </a>.
+      </figcaption>
+    </figure>
+
+    <!-- Summary of research findings -->
+    <h2>Research Summary</h2>
+
+    <p>
+      Throughout my research, I learned that cookies
+      serve several different purposes. Before researching
+      this topic, I mainly associated cookies with the
+      notifications that appear when visiting websites.
+      However, cookies also support important features
+      such as login sessions, shopping carts, and saved
+      preferences.
+    </p>
+
+    <p>
+      I also learned that online tracking can occur
+      through other technologies, including browser
+      fingerprinting and tracking pixels. This helped
+      me understand why deleting cookies does not
+      completely prevent online tracking.
+    </p>
+
+    <div class="highlight">
+      <p>
+        One of the most important things I learned is
+        that users should understand their privacy
+        options before accepting cookies. Reviewing
+        browser settings and website permissions can
+        help individuals make more informed decisions
+        about their personal information.
+      </p>
+    </div>
+
+    <!-- Link to interactive assessment -->
+    <h2>Test Your Knowledge</h2>
+
+    <p>
+      After reviewing these resources, complete the
+      interactive quiz to see how much you have learned
+      about cookies and online privacy.
     </p>
 
     <p>
       <a href="quiz.html">
-        <strong>Test Your Knowledge</strong>
+        <strong>Take the Quiz</strong>
       </a>
     </p>
 

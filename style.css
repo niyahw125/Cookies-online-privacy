@@ -1,21 +1,25 @@
-/* General website layout */
+/* General website settings */
+* {
+  box-sizing: border-box;
+}
+
 body {
   font-family: Arial, sans-serif;
   font-size: 16px;
   line-height: 1.6;
   background-color: #f8f5f1;
   color: #333333;
-  max-width: 1000px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: 24px;
 }
 
-/* Navigation menu */
+/* Responsive navigation menu */
 nav {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 18px;
+  gap: 12px;
   background-color: #292421;
   padding: 18px;
   margin-bottom: 30px;
@@ -26,39 +30,53 @@ nav a {
   color: white;
   text-decoration: none;
   font-weight: bold;
+  padding: 12px;
+  border-radius: 6px;
 }
 
-nav a:hover {
-  color: #ffd580;
-  text-decoration: underline;
+nav a:hover,
+nav a:focus {
+  background-color: #704214;
+  color: white;
 }
 
-/* Page headings */
+/* Main content layout */
+main {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Website headings */
 h1 {
   color: #49331f;
   text-align: center;
-  font-size: 34px;
+  font-size: 36px;
+  line-height: 1.3;
 }
 
 h2 {
   color: #704214;
   margin-top: 28px;
+  font-size: 25px;
 }
 
 h3 {
   color: #49331f;
+  font-size: 20px;
 }
 
-/* Regular links */
+/* Links */
 a {
   color: #704214;
+  overflow-wrap: anywhere;
 }
 
 a:hover {
   text-decoration: underline;
 }
 
-/* Introduction section */
+/* Highlighted content */
 .highlight {
   background-color: #eee2d3;
   border-left: 5px solid #704214;
@@ -67,30 +85,58 @@ a:hover {
   margin-bottom: 24px;
 }
 
-/* Homepage title */
-#home-title {
-  font-size: 36px;
+/* Responsive images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+  border-radius: 8px;
 }
 
-/* Tables */
+figure {
+  margin: 20px auto;
+  width: 100%;
+}
+
+figcaption {
+  font-size: 14px;
+  text-align: center;
+  color: #555555;
+  margin-top: 8px;
+}
+
+/* Responsive tables */
 table {
   width: 100%;
   border-collapse: collapse;
   margin: 20px 0;
   background-color: white;
+  table-layout: fixed;
 }
 
 th, td {
   border: 1px solid #cccccc;
   padding: 12px;
   text-align: left;
+  overflow-wrap: anywhere;
+  vertical-align: top;
 }
 
 th {
   background-color: #eee2d3;
+  color: #49331f;
 }
 
-/* Key concepts */
+tr:nth-child(even) {
+  background-color: #faf7f3;
+}
+
+/* Lists and definitions */
+li {
+  margin-bottom: 8px;
+}
+
 dt {
   font-weight: bold;
   color: #704214;
@@ -102,52 +148,46 @@ dd {
   margin-bottom: 14px;
 }
 
-/* Website images */
-img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 8px;
-}
-
-/* Quiz timer */
+/* Quiz countdown timer */
 #timer {
   color: #704214;
   font-weight: bold;
   font-size: 26px;
 }
 
-/* Quiz form */
+/* Responsive quiz layout */
 #quizForm {
+  width: 100%;
   max-width: 850px;
   margin: 25px auto;
 }
 
-/* Individual question boxes */
 fieldset {
   background-color: white;
   border: 1px solid #d8c7b5;
   border-radius: 12px;
   padding: 22px;
-  margin-bottom: 24px;
+  margin: 0 0 24px;
   min-width: 0;
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
 }
 
-/* Question headings */
 legend {
   font-size: 18px;
   font-weight: bold;
   color: #49331f;
   padding: 0 8px;
   max-width: 100%;
-  box-sizing: border-box;
+  overflow-wrap: anywhere;
 }
 
-/* Answer choices */
+/* Touch-friendly answer choices */
 label {
   display: inline-block;
-  padding: 7px;
+  padding: 10px;
   cursor: pointer;
+  min-height: 44px;
+  max-width: 100%;
 }
 
 label:hover {
@@ -155,7 +195,7 @@ label:hover {
   border-radius: 5px;
 }
 
-/* Fill-in-the-blank answer boxes */
+/* Fill-in-the-blank questions */
 input[type="text"] {
   width: 100%;
   max-width: 400px;
@@ -163,27 +203,28 @@ input[type="text"] {
   border: 1px solid #b8a38c;
   border-radius: 6px;
   font-size: 16px;
-  box-sizing: border-box;
 }
 
-/* Multiple-choice and checkbox styling */
+/* Multiple-choice and checkbox controls */
 input[type="radio"],
 input[type="checkbox"] {
   accent-color: #704214;
-  width: 18px;
-  height: 18px;
+  width: 20px;
+  height: 20px;
   margin-right: 8px;
   cursor: pointer;
   vertical-align: middle;
 }
 
-/* Highlight selected text fields */
-input[type="text"]:focus {
-  outline: 2px solid #704214;
-  background-color: #fffaf5;
+/* Keyboard accessibility */
+input:focus,
+button:focus,
+a:focus {
+  outline: 3px solid #b77a38;
+  outline-offset: 3px;
 }
 
-/* Submit and retake buttons */
+/* Quiz buttons */
 button {
   background-color: #704214;
   color: white;
@@ -194,6 +235,7 @@ button {
   border-radius: 8px;
   cursor: pointer;
   margin: 5px;
+  min-height: 44px;
   transition: background-color 0.3s;
 }
 
@@ -201,7 +243,6 @@ button:hover {
   background-color: #49331f;
 }
 
-/* Retake quiz button */
 button[type="reset"] {
   background-color: #555555;
 }
@@ -210,29 +251,24 @@ button[type="reset"]:hover {
   background-color: #333333;
 }
 
-/* Disabled submit button */
 button:disabled {
-  background-color: #999999;
+  background-color: #777777;
   cursor: not-allowed;
 }
 
-/* Quiz results section */
+/* Quiz feedback and results */
 #results:not(:empty) {
   background-color: white;
   border: 1px solid #d8c7b5;
   border-radius: 12px;
   padding: 25px;
   margin-top: 30px;
+  overflow-wrap: anywhere;
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
 }
 
-#results h2 {
-  text-align: center;
-  margin-top: 0;
-}
-
+#results h2,
 #results h3 {
-  font-size: 22px;
   text-align: center;
 }
 
@@ -250,37 +286,137 @@ footer {
   text-align: center;
 }
 
-/* Mobile-friendly layout */
-@media screen and (max-width: 600px) {
+/* Tablet layout: screens up to 768 pixels */
+@media screen and (max-width: 768px) {
+
   body {
-    padding: 12px;
+    padding: 18px;
   }
 
   nav {
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    padding: 12px;
   }
 
-  h1, #home-title {
-    font-size: 26px;
+  nav a {
+    text-align: center;
+    padding: 12px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  h2 {
+    font-size: 23px;
   }
 
   fieldset {
+    padding: 18px;
+  }
+
+  th, td {
+    padding: 9px;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  #quizForm {
+    width: 100%;
+  }
+}
+
+/* Smartphone layout: screens up to 480 pixels */
+@media screen and (max-width: 480px) {
+
+  body {
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  /* Stack navigation links vertically */
+  nav {
+    grid-template-columns: 1fr;
+    gap: 5px;
+    padding: 10px;
+  }
+
+  nav a {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    background-color: #3c332e;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  .highlight {
     padding: 14px;
+  }
+
+  /* Adjust tables for smaller screens */
+  table {
+    font-size: 14px;
+  }
+
+  th, td {
+    padding: 6px;
+  }
+
+  /* Adjust quiz questions and controls */
+  fieldset {
+    padding: 14px;
+    margin-bottom: 18px;
   }
 
   legend {
     font-size: 16px;
   }
 
-  button {
+  label {
     width: 100%;
-    margin: 6px 0;
+    padding: 10px;
   }
 
-  th, td {
-    padding: 6px;
-    overflow-wrap: anywhere;
+  input[type="text"] {
+    width: 100%;
+    max-width: none;
+  }
+
+  button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  #timer {
+    font-size: 22px;
+  }
+
+  #results:not(:empty) {
+    padding: 15px;
+  }
+
+  ul, ol {
+    padding-left: 24px;
+  }
+
+  footer {
+    font-size: 13px;
   }
 }

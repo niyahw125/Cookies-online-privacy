@@ -10,9 +10,9 @@
 <body>
 
   <!-- Main navigation menu -->
-  <nav>
+  <nav aria-label="Main navigation">
     <a href="index.html">Home</a>
-    <a href="cookies.html">How Cookies Work</a>
+    <a href="cookies.html" aria-current="page">How Cookies Work</a>
     <a href="privacy.html">Cookies and Privacy</a>
     <a href="concepts.html">Key Concepts</a>
     <a href="references.html">References</a>
@@ -24,66 +24,82 @@
 
     <h1>How Cookies Work</h1>
 
-    <!-- Introduction to cookies -->
-    <h2>What Are Cookies?</h2>
+    <!-- Introduction to HTTP cookies -->
+    <div class="highlight">
+      <p>
+        Cookies are small pieces of data that websites store
+        in a user's browser. They help websites remember
+        information between visits and provide a more
+        personalized browsing experience.
+      </p>
+    </div>
 
-    <p class="highlight">
-      Cookies are small pieces of data that websites store in your
-      browser. They allow websites to remember information about
-      your visit and make your browsing experience more convenient.
+    <h2>Why Were Cookies Created?</h2>
+
+    <p>
+      HTTP, which stands for Hypertext Transfer Protocol,
+      is the system browsers and websites use to communicate.
+      HTTP is stateless, meaning that each request is handled
+      independently. Without additional technology, a website
+      would have difficulty remembering a visitor's previous
+      activity between requests.
     </p>
 
     <p>
-      For example, when you visit an online clothing store and add
-      items to your shopping cart, cookies can help the website
-      remember those items while you continue shopping.
+      Cookies help solve this problem by allowing websites
+      to recognize a browser and connect different requests
+      to the same session. This makes features such as online
+      shopping carts and account logins possible.
     </p>
 
-    <!-- Common uses of cookies -->
-    <h2>Why Do Websites Use Cookies?</h2>
-
-    <p>
-      Websites use cookies for several reasons. Some cookies help
-      websites function properly, while others collect information
-      about how visitors interact with a website.
-    </p>
-
-    <ul>
-      <li>Remembering login sessions.</li>
-      <li>Saving language preferences.</li>
-      <li>Keeping items in a shopping cart.</li>
-      <li>Collecting website traffic information.</li>
-      <li>Providing personalized advertisements.</li>
-      <li>Remembering website settings.</li>
-    </ul>
-
-    <!-- Step-by-step explanation -->
+    <!-- Explanation of cookie storage -->
     <h2>How Does a Cookie Work?</h2>
 
     <ol>
-      <li>A user visits a website.</li>
-      <li>The website asks the browser to save a cookie.</li>
-      <li>The browser stores the cookie if it is allowed.</li>
-      <li>The user continues browsing or returns to the website.</li>
-      <li>The browser sends the cookie back when applicable.</li>
-      <li>The website uses the information to recognize the session
+      <li>A user visits a website using a web browser.</li>
+      <li>The browser sends an HTTP request to the website's server.</li>
+      <li>The server responds and may include a Set-Cookie header.</li>
+      <li>The browser stores the cookie if permitted.</li>
+      <li>The browser sends applicable cookies with future requests.</li>
+      <li>The server uses the information to recognize the session
           or remember preferences.</li>
     </ol>
 
-    <!-- Comparison table -->
+    <p>
+      For example, a shopping website may assign a unique
+      identification number to a visitor's shopping session.
+      The browser stores that number in a cookie, while the
+      website's server stores the shopping cart information
+      associated with it.
+    </p>
+
+    <!-- Common cookie purposes -->
+    <h2>Why Do Websites Use Cookies?</h2>
+
+    <ul>
+      <li>Maintaining login sessions.</li>
+      <li>Remembering language preferences.</li>
+      <li>Saving shopping cart items.</li>
+      <li>Collecting website traffic statistics.</li>
+      <li>Providing personalized advertisements.</li>
+      <li>Remembering accessibility and display settings.</li>
+      <li>Supporting website security features.</li>
+    </ul>
+
+    <!-- Responsive comparison table -->
     <h2>Session and Persistent Cookies</h2>
 
     <p>
-      Cookies can be classified based on how long they remain
-      stored in a browser.
+      Cookies can be classified according to how long they
+      remain stored in a browser.
     </p>
 
     <table>
       <thead>
         <tr>
-          <th>Cookie Type</th>
-          <th>How Long It Lasts</th>
-          <th>Example Use</th>
+          <th scope="col">Cookie Type</th>
+          <th scope="col">Duration</th>
+          <th scope="col">Example</th>
         </tr>
       </thead>
 
@@ -91,63 +107,156 @@
         <tr>
           <td>Session Cookie</td>
           <td>Usually until the browser session ends</td>
-          <td>Keeping a user signed in while browsing</td>
+          <td>Temporary login session</td>
         </tr>
 
         <tr>
           <td>Persistent Cookie</td>
-          <td>Until it expires or is deleted</td>
-          <td>Remembering language preferences for future visits</td>
+          <td>Until expiration or deletion</td>
+          <td>Saved language preference</td>
         </tr>
       </tbody>
     </table>
 
-    <!-- First-party and third-party cookies -->
+    <p>
+      Session cookies are generally temporary, while persistent
+      cookies can remain available across multiple browsing
+      sessions. Some browsers may restore session cookies
+      when a previous session is reopened.
+    </p>
+
+    <!-- Cookie ownership and tracking -->
     <h2>First-Party and Third-Party Cookies</h2>
 
     <h3>First-Party Cookies</h3>
 
     <p>
-      First-party cookies are associated with the website you
-      are currently visiting. They are commonly used to remember
-      login information, preferences, and shopping cart activity.
+      First-party cookies are associated with the website
+      a person is directly visiting. They are commonly used
+      to maintain login sessions, save preferences, and
+      remember shopping cart activity.
     </p>
 
     <h3>Third-Party Cookies</h3>
 
     <p>
-      Third-party cookies are associated with a different website
-      that provides content or services on the page you are visiting.
-      Advertising companies may use these cookies to track browsing
-      activity across multiple websites.
+      Third-party cookies are associated with a different
+      website that provides content or services on the
+      page being visited. Advertising companies may use
+      these cookies to recognize browsers across multiple
+      websites when browser settings permit them.
     </p>
 
-    <!-- Everyday example -->
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Feature</th>
+          <th scope="col">First-Party</th>
+          <th scope="col">Third-Party</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Source</td>
+          <td>Website being visited</td>
+          <td>Another website or service</td>
+        </tr>
+
+        <tr>
+          <td>Common Purpose</td>
+          <td>Website functionality</td>
+          <td>Advertising and tracking</td>
+        </tr>
+
+        <tr>
+          <td>Example</td>
+          <td>Saved shopping cart</td>
+          <td>Personalized advertisements</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Additional research about cookie security -->
+    <h2>Cookie Security Features</h2>
+
+    <p>
+      Website developers can use cookie attributes to
+      reduce certain security risks and control how
+      cookies are transmitted and accessed.
+    </p>
+
+    <ul>
+      <li>
+        <strong>Secure:</strong>
+        Restricts cookie transmission to secure connections
+        such as HTTPS.
+      </li>
+
+      <li>
+        <strong>HttpOnly:</strong>
+        Prevents client-side JavaScript from directly
+        reading the cookie.
+      </li>
+
+      <li>
+        <strong>SameSite:</strong>
+        Controls when cookies are included with
+        cross-site requests.
+      </li>
+
+      <li>
+        <strong>Max-Age:</strong>
+        Determines how long a cookie should remain stored.
+      </li>
+    </ul>
+
+    <p>
+      These features help developers protect information
+      and reduce the possibility of unauthorized access
+      to user sessions.
+    </p>
+
+    <!-- Everyday application -->
     <h2>Real-Life Example</h2>
 
-    <p>
-      Imagine shopping for shoes online and leaving the website
-      without purchasing anything. Later, you visit another website
-      and see an advertisement for the same pair of shoes.
-      This can happen because of online tracking technologies,
-      including third-party cookies.
-    </p>
+    <div class="highlight">
+      <p>
+        Imagine shopping for clothes online and adding
+        several items to your shopping cart. You continue
+        browsing different pages, but your items remain
+        in the cart. A cookie can help the website recognize
+        your shopping session and retrieve those items.
+      </p>
 
-    <p>
-      This example shows how cookies can be helpful for businesses
-      while also creating privacy concerns for internet users.
-    </p>
+      <p>
+        If you return another day and the website still
+        remembers your preferences, a persistent cookie
+        may be responsible.
+      </p>
+    </div>
 
-    <!-- Additional learning resources -->
+    <!-- Research resources -->
     <h2>Learn More</h2>
 
     <p>
-      Visit
-      <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies">
-        MDN Web Docs
-      </a>
-      to learn more about how HTTP cookies work.
+      Additional information about how cookies work
+      can be found through the following resources.
     </p>
+
+    <ul>
+      <li>
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies">
+          MDN Web Docs – Using HTTP Cookies
+        </a>
+      </li>
+
+      <li>
+        <a href="https://developer.mozilla.org/en-US/docs/Web/Privacy/Guides/Third-party_cookies">
+          MDN Web Docs – Third-Party Cookies
+        </a>
+      </li>
+    </ul>
 
     <p>
       <a href="privacy.html">

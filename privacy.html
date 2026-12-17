@@ -10,10 +10,10 @@
 <body>
 
   <!-- Main navigation menu -->
-  <nav>
+  <nav aria-label="Main navigation">
     <a href="index.html">Home</a>
     <a href="cookies.html">How Cookies Work</a>
-    <a href="privacy.html">Cookies and Privacy</a>
+    <a href="privacy.html" aria-current="page">Cookies and Privacy</a>
     <a href="concepts.html">Key Concepts</a>
     <a href="references.html">References</a>
     <a href="quiz.html">Quiz</a>
@@ -25,26 +25,31 @@
     <h1>Cookies and Privacy</h1>
 
     <!-- Introduction to online privacy -->
-    <p class="highlight">
-      Cookies can make browsing the internet easier, but they
-      can also create privacy concerns. Understanding how your
-      information is collected can help you make better decisions
-      while using websites.
-    </p>
+    <div class="highlight">
+      <p>
+        Cookies can make browsing the internet more convenient,
+        but they can also create privacy concerns. Understanding
+        how websites collect and use information can help
+        individuals make better decisions about their privacy.
+      </p>
+    </div>
 
-    <h2>How Cookies Affect Privacy</h2>
-
-    <p>
-      Some cookies allow companies to collect information about
-      your browsing activity, interests, and online behavior.
-      This information may be used to personalize advertisements
-      and recommend products or services.
-    </p>
+    <h2>How Cookies Affect Online Privacy</h2>
 
     <p>
-      Although personalized advertisements can sometimes be
-      helpful, many users may feel uncomfortable knowing that
-      their online activity is being tracked.
+      Every time someone visits a website, information about
+      their activity may be collected. Some websites use
+      cookies to remember preferences, while others use
+      cookies to analyze browsing behavior and personalize
+      advertisements.
+    </p>
+
+    <p>
+      When a person visits multiple websites that use the
+      same advertising service, that service may recognize
+      their browser through third-party cookies. Over time,
+      this information can help companies develop a profile
+      of the person's interests and shopping habits.
     </p>
 
     <!-- Information collected through tracking -->
@@ -52,48 +57,109 @@
 
     <ul>
       <li>Websites and pages visited.</li>
-      <li>Products viewed or added to a shopping cart.</li>
-      <li>Links and advertisements clicked.</li>
-      <li>Time spent on certain pages.</li>
-      <li>Language and website preferences.</li>
-      <li>Browsing interests and activity patterns.</li>
+      <li>Products viewed or purchased.</li>
+      <li>Advertisements and links clicked.</li>
+      <li>Time spent on certain websites.</li>
+      <li>Language and browser preferences.</li>
+      <li>Shopping interests and browsing patterns.</li>
+      <li>Device and browser characteristics.</li>
     </ul>
 
-    <!-- Privacy risks -->
+    <p>
+      Cookies often contain identification numbers that
+      allow websites to connect browsing activity with
+      information stored on their servers.
+    </p>
+
+    <!-- Major privacy concerns -->
     <h2>Potential Privacy Risks</h2>
 
     <h3>Online Tracking</h3>
 
     <p>
-      Third-party cookies can allow advertising companies to
-      follow users across different websites and collect
-      information about their interests.
+      Online tracking allows companies to collect information
+      about how users interact with websites. This can happen
+      through cookies, tracking pixels, browser fingerprinting,
+      and other technologies.
     </p>
 
     <h3>Targeted Advertising</h3>
 
     <p>
-      Companies can use browsing information to display
-      advertisements based on products or services that
-      users have previously viewed.
+      Companies may use collected information to display
+      advertisements based on previous searches, purchases,
+      and browsing activity. Although some people appreciate
+      personalized advertisements, others may find them
+      uncomfortable or invasive.
     </p>
 
     <h3>Data Sharing</h3>
 
     <p>
-      Some websites share collected information with advertising
-      companies and other third parties. Users may not always
-      understand who has access to their information.
+      Some websites share collected information with
+      advertising networks, analytics providers, and other
+      businesses. Users may not always understand how
+      many companies have access to their information.
+    </p>
+
+    <h3>Session Theft</h3>
+
+    <p>
+      Cookies used to maintain login sessions can create
+      security concerns if they are stolen. Someone who
+      obtains a valid session cookie may be able to access
+      a user's account without entering the original password.
+      Secure website development helps reduce this risk.
+    </p>
+
+    <!-- Additional tracking technologies -->
+    <h2>Tracking Methods Beyond Cookies</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Method</th>
+          <th scope="col">How It Works</th>
+          <th scope="col">Privacy Concern</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Cookies</td>
+          <td>Stores small pieces of data in a browser.</td>
+          <td>May connect multiple browsing activities.</td>
+        </tr>
+
+        <tr>
+          <td>Tracking Pixels</td>
+          <td>Loads small images or resources to record activity.</td>
+          <td>May record page visits or email openings.</td>
+        </tr>
+
+        <tr>
+          <td>Browser Fingerprinting</td>
+          <td>Combines browser and device characteristics.</td>
+          <td>May recognize users without cookies.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      These tracking methods demonstrate why deleting cookies
+      alone does not completely prevent online tracking.
+      Users may need to combine several privacy protection
+      methods to reduce the amount of information collected.
     </p>
 
     <!-- Cookie consent explanation -->
-    <h2>What Is Cookie Consent?</h2>
+    <h2>Understanding Cookie Consent</h2>
 
     <p>
-      Cookie consent is when a user gives a website permission
-      to use certain cookies. Many websites display a cookie
-      banner that allows visitors to accept, reject, or manage
-      their cookie preferences.
+      Cookie consent allows visitors to make decisions about
+      certain cookies used by a website. Many websites display
+      a banner when a person first visits, giving them options
+      to accept, reject, or manage their preferences.
     </p>
 
     <h3>Common Cookie Banner Options</h3>
@@ -101,8 +167,8 @@
     <table>
       <thead>
         <tr>
-          <th>Option</th>
-          <th>Meaning</th>
+          <th scope="col">Option</th>
+          <th scope="col">Meaning</th>
         </tr>
       </thead>
 
@@ -114,66 +180,111 @@
 
         <tr>
           <td>Reject Optional Cookies</td>
-          <td>Declines cookies that are not necessary for
+          <td>Declines cookies that are not required for
               basic website functions.</td>
         </tr>
 
         <tr>
           <td>Manage Preferences</td>
-          <td>Allows users to choose which categories of
-              cookies they want to allow.</td>
+          <td>Allows users to choose which cookie
+              categories they want to accept.</td>
         </tr>
       </tbody>
     </table>
 
-    <!-- Original cookie banner example -->
-    <h2>A Real Cookie Notice</h2>
+    <!-- Responsive image and caption -->
+    <h2>Real-World Cookie Banner Example</h2>
 
     <p>
-      The image below shows an example of a cookie notice
-      displayed on the UGG website. Visitors can review
-      their options and manage their cookie preferences.
+      The image below shows a cookie notice from the
+      UGG website. Visitors can review the notice and
+      manage their preferences before continuing.
     </p>
 
     <figure>
       <img src="cookie-banner.jpeg"
-           alt="UGG cookie notice with Got It and Manage Preferences options">
+           alt="UGG cookie notice showing Got It and Manage Preferences options"
+           loading="lazy">
 
       <figcaption>
-        Example of a cookie consent banner from the UGG website.
+        Figure 1. Example of a cookie consent banner
+        from the UGG website.
       </figcaption>
     </figure>
 
-    <!-- Privacy management recommendations -->
+    <p>
+      Instead of immediately accepting a cookie notice,
+      users can review the available preferences to determine
+      which types of information they are comfortable sharing.
+    </p>
+
+    <!-- Practical privacy recommendations -->
     <h2>How to Protect Your Online Privacy</h2>
 
     <ol>
-      <li>Review cookie notices before accepting them.</li>
+      <li>Read cookie notices before accepting them.</li>
       <li>Reject unnecessary advertising cookies when possible.</li>
       <li>Limit third-party cookies through browser settings.</li>
-      <li>Delete saved cookies when needed.</li>
+      <li>Delete stored cookies when needed.</li>
       <li>Review website privacy policies.</li>
-      <li>Regularly check your browser's privacy settings.</li>
+      <li>Keep browsers updated.</li>
+      <li>Review privacy settings regularly.</li>
+      <li>Sign out of accounts when using shared computers.</li>
     </ol>
 
-    <p class="highlight">
-      Deleting cookies may sign you out of websites and remove
-      saved preferences. Managing cookies can improve your
-      privacy, but it does not prevent every type of online
-      tracking.
-    </p>
-
-    <!-- Additional research -->
-    <h2>Learn More About Online Privacy</h2>
+    <h2>What Happens When You Delete Cookies?</h2>
 
     <p>
-      The
-      <a href="https://consumer.ftc.gov/articles/how-websites-and-apps-collect-and-use-your-information">
-        Federal Trade Commission
-      </a>
-      provides additional information about online tracking
-      and ways to manage your personal information.
+      Deleting cookies removes stored cookie information
+      from your browser. This may sign you out of websites,
+      remove saved preferences, or affect shopping carts.
+      However, deleting cookies does not automatically
+      remove information already collected and stored
+      by companies.
     </p>
+
+    <!-- Summary of research findings -->
+    <h2>Conclusion</h2>
+
+    <div class="highlight">
+      <p>
+        Cookies are an important part of how modern websites
+        function. They make everyday activities such as
+        shopping and signing into accounts more convenient.
+        However, they can also be used to collect information
+        about users and track online behavior.
+      </p>
+
+      <p>
+        Understanding how cookies work, reviewing consent
+        options, and managing browser settings can help
+        people make more informed decisions about their
+        online privacy.
+      </p>
+    </div>
+
+    <!-- Supporting research -->
+    <h2>Additional Resources</h2>
+
+    <ul>
+      <li>
+        <a href="https://consumer.ftc.gov/articles/how-websites-and-apps-collect-and-use-your-information">
+          Federal Trade Commission – Online Tracking
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.mozilla.org/en-US/kb/clear-cookies-and-site-data-firefox">
+          Mozilla Support – Managing Cookies
+        </a>
+      </li>
+
+      <li>
+        <a href="https://www.firefox.com/en-US/features/block-fingerprinting/">
+          Firefox – Browser Fingerprinting
+        </a>
+      </li>
+    </ul>
 
     <p>
       <a href="concepts.html">

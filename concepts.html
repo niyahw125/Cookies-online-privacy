@@ -10,11 +10,11 @@
 <body>
 
   <!-- Main navigation menu -->
-  <nav>
+  <nav aria-label="Main navigation">
     <a href="index.html">Home</a>
     <a href="cookies.html">How Cookies Work</a>
     <a href="privacy.html">Cookies and Privacy</a>
-    <a href="concepts.html">Key Concepts</a>
+    <a href="concepts.html" aria-current="page">Key Concepts</a>
     <a href="references.html">References</a>
     <a href="quiz.html">Quiz</a>
     <a href="about.html">About</a>
@@ -24,131 +24,188 @@
 
     <h1>Key Concepts</h1>
 
-    <p class="highlight">
-      Understanding the following terms can help you learn
-      how cookies work and how they affect your online privacy.
-    </p>
+    <!-- Introduction to important terminology -->
+    <div class="highlight">
+      <p>
+        Understanding these terms can help users learn how
+        websites collect information, how cookies work, and
+        how different technologies affect online privacy.
+      </p>
+    </div>
 
-    <!-- Cookie definitions -->
+    <!-- Cookie terminology -->
     <h2>Types of Cookies</h2>
 
     <dl>
       <dt>Cookies</dt>
       <dd>
-        Small pieces of data stored in your browser that help
-        websites remember information about your visits.
+        Small pieces of data stored in a browser that
+        allow websites to remember information about
+        a user's activity or preferences.
       </dd>
 
       <dt>First-Party Cookies</dt>
       <dd>
-        Cookies associated with the website you are currently
-        visiting. They often remember your preferences and
-        login sessions.
+        Cookies associated with the website a person
+        is directly visiting. They are commonly used
+        to maintain login sessions and save preferences.
       </dd>
 
       <dt>Third-Party Cookies</dt>
       <dd>
-        Cookies associated with a different website that
-        provides content on the page you are visiting.
-        They can be used to track activity across websites.
+        Cookies associated with a different website or
+        service that provides content on the current page.
+        They may be used for advertising and tracking
+        across multiple websites.
       </dd>
 
       <dt>Session Cookies</dt>
       <dd>
-        Temporary cookies that usually expire when your
-        browser session ends.
+        Temporary cookies that usually expire when
+        a browser session ends.
       </dd>
 
       <dt>Persistent Cookies</dt>
       <dd>
-        Cookies that remain stored in your browser until
+        Cookies that remain stored in a browser until
         they expire or are deleted.
       </dd>
 
       <dt>Essential Cookies</dt>
       <dd>
-        Cookies needed for basic website functions, such
-        as maintaining a shopping cart or login session.
+        Cookies needed to support basic website functions,
+        such as maintaining login sessions and shopping carts.
+      </dd>
+
+      <dt>Analytics Cookies</dt>
+      <dd>
+        Cookies used to collect information about website
+        traffic and how visitors interact with different pages.
       </dd>
 
       <dt>Advertising Cookies</dt>
       <dd>
-        Cookies used to collect information about browsing
-        activity and provide personalized advertisements.
+        Cookies used to understand browsing interests,
+        measure advertising performance, and provide
+        personalized advertisements.
       </dd>
     </dl>
 
-    <!-- Online privacy definitions -->
+    <!-- Privacy and tracking terminology -->
     <h2>Online Privacy Terms</h2>
 
     <dl>
       <dt>Online Privacy</dt>
       <dd>
-        The ability to manage how your personal information
-        is collected, used, and shared online.
+        The ability to manage how personal information
+        is collected, used, stored, and shared online.
       </dd>
 
       <dt>Online Tracking</dt>
       <dd>
-        The collection of information about what users do
-        online, including websites visited and links clicked.
+        The collection of information about a person's
+        online activity, including websites visited,
+        products viewed, and links clicked.
       </dd>
 
       <dt>Cookie Consent</dt>
       <dd>
-        Giving a website permission to use certain cookies,
-        usually through a cookie banner.
+        Permission given to a website to use certain
+        cookies, often through a cookie consent banner.
       </dd>
 
       <dt>Privacy Settings</dt>
       <dd>
-        Controls that allow users to manage how websites
-        and browsers collect and share information.
+        Controls that allow users to manage certain
+        information collected by websites and browsers.
       </dd>
 
       <dt>Targeted Advertising</dt>
       <dd>
-        Advertisements selected based on a user's interests,
-        browsing history, or previous online activity.
+        Advertisements selected based on a person's
+        interests, browsing activity, or previous purchases.
       </dd>
 
       <dt>Privacy Policy</dt>
       <dd>
-        A document explaining how a website collects,
-        uses, stores, and shares personal information.
+        A document explaining how an organization
+        collects, uses, protects, and shares personal
+        information.
       </dd>
 
       <dt>Browser Fingerprinting</dt>
       <dd>
-        A tracking method that uses a combination of browser
-        and device characteristics to recognize users,
-        sometimes without using cookies.
+        A tracking technique that combines information
+        about a browser and device to recognize users,
+        sometimes without relying on cookies.
+      </dd>
+
+      <dt>Tracking Pixels</dt>
+      <dd>
+        Small images or resources that can record
+        activity when a webpage or email is opened.
       </dd>
     </dl>
 
-    <!-- Comparison of cookie categories -->
+    <!-- Technical and cybersecurity terminology -->
+    <h2>Technical and Security Terms</h2>
+
+    <dl>
+      <dt>HTTP</dt>
+      <dd>
+        Hypertext Transfer Protocol is used to exchange
+        information between web browsers and servers.
+      </dd>
+
+      <dt>HTTPS</dt>
+      <dd>
+        A secure version of HTTP that uses encryption
+        to protect information while it travels between
+        a browser and a server.
+      </dd>
+
+      <dt>Session ID</dt>
+      <dd>
+        An identifier that allows a website to connect
+        multiple requests to the same user session.
+      </dd>
+
+      <dt>Web Browser</dt>
+      <dd>
+        Software used to access websites, such as
+        Google Chrome, Safari, Firefox, and Microsoft Edge.
+      </dd>
+
+      <dt>Web Server</dt>
+      <dd>
+        A computer or software system that processes
+        requests and delivers website content to browsers.
+      </dd>
+    </dl>
+
+    <!-- Responsive comparison table -->
     <h2>Cookie Comparison</h2>
 
     <table>
       <thead>
         <tr>
-          <th>Cookie Type</th>
-          <th>Main Purpose</th>
-          <th>Example</th>
+          <th scope="col">Cookie Type</th>
+          <th scope="col">Purpose or Feature</th>
+          <th scope="col">Example</th>
         </tr>
       </thead>
 
       <tbody>
         <tr>
           <td>First-Party</td>
-          <td>Remember website activity</td>
+          <td>Associated with the current website</td>
           <td>Saved shopping cart</td>
         </tr>
 
         <tr>
           <td>Third-Party</td>
-          <td>Support services across websites</td>
-          <td>Advertising tracking</td>
+          <td>Associated with another website</td>
+          <td>Advertising service</td>
         </tr>
 
         <tr>
@@ -159,27 +216,57 @@
 
         <tr>
           <td>Persistent</td>
-          <td>Long-term storage</td>
+          <td>Storage across visits</td>
           <td>Saved language preference</td>
+        </tr>
+
+        <tr>
+          <td>Analytics</td>
+          <td>Measure website activity</td>
+          <td>Visitor statistics</td>
+        </tr>
+
+        <tr>
+          <td>Advertising</td>
+          <td>Personalize advertisements</td>
+          <td>Product recommendations</td>
         </tr>
       </tbody>
     </table>
 
-    <!-- Quiz preparation -->
-    <h2>Test Your Understanding</h2>
+    <!-- Explanation of overlapping cookie categories -->
+    <h2>How These Concepts Connect</h2>
 
-    <p class="highlight">
-      Now that you have reviewed these key concepts,
-      test your knowledge by completing the interactive
-      quiz. You will receive your score and correct
-      answers immediately after submitting.
+    <p>
+      A cookie can belong to more than one category.
+      For example, a first-party cookie can also be
+      a persistent cookie if a website uses it to
+      remember a language preference across multiple
+      visits.
     </p>
 
     <p>
+      Understanding these differences helps users
+      recognize why websites request permission to
+      store cookies and how those cookies may affect
+      their online experience.
+    </p>
+
+    <!-- Quiz preparation -->
+    <h2>Test Your Understanding</h2>
+
+    <div class="highlight">
+      <p>
+        Now that you have reviewed these important
+        concepts, complete the interactive quiz to
+        test your understanding of cookies and
+        online privacy.
+      </p>
+
       <a href="quiz.html">
         <strong>Take the Quiz</strong>
       </a>
-    </p>
+    </div>
 
   </main>
 

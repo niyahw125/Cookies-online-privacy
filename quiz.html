@@ -8,15 +8,36 @@
 </head>
 <body>
  
-<nav>
+<!-- Responsive navigation menu -->
+<nav aria-label="Main navigation">
   <a href="index.html">Home</a>
   <a href="cookies.html">How Cookies Work</a>
   <a href="privacy.html">Cookies and Privacy</a>
   <a href="concepts.html">Key Concepts</a>
   <a href="references.html">References</a>
-  <a href="quiz.html">Quiz</a>
+  <a href="quiz.html" aria-current="page">Quiz</a>
   <a href="about.html">About</a>
 </nav>
+
+<main>
+
+  <!-- Quiz instructions -->
+  <h1>Test Your Knowledge</h1>
+
+  <div class="highlight">
+    <p>
+      Test your understanding of cookies and online privacy.
+      You have 10 minutes to answer 10 questions.
+    </p>
+
+    <ul>
+      <li>Complete two fill-in-the-blank questions.</li>
+      <li>Complete six multiple-choice questions.</li>
+      <li>Complete two select-all-that-apply questions.</li>
+      <li>Score at least 70% to pass.</li>
+      <li>Review your results and retake the quiz if needed.</li>
+    </ul>
+  </div>
  
   
 <h1>Test Your Knowledge</h1>
@@ -211,7 +232,9 @@
 
 <!-- Quiz results -->
 <div id="results"></div>
+</main>
 
+<!-- External JavaScript for quiz functionality -->
 <script src="quiz.js"></script>
 <footer>
   <p>
